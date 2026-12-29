@@ -1,0 +1,40 @@
+[package]
+name = "ffb-core"
+description = "Cross-platform racing wheel force-feedback engine, hardware registry, HID/DirectInput/evdev backends, and DualSense haptics"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[features]
+default = []
+# DualSense HD haptics over USB audio (48 kHz 4-ch cpal); Linux builds need ALSA development headers (libasound2-dev)
+audio = ["dep:cpal"]
+
+[dependencies]
+rtrb = "0.4"
+cpal = { version = "0.18", optional = true }
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+
+[target.'cfg(any(target_os = "macos", target_os = "linux"))'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+evdev = "0.13"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.101", features = [
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[lints]
+workspace = true

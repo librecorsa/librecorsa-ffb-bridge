@@ -1,0 +1,29 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/ffb-core",
+    "crates/ffb-bridge",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license-file = "LICENSE"
+repository = "https://github.com/librecorsa/librecorsa-ffb-bridge"
+authors = ["Alp Yalay", "LibreCorsa contributors"]
+keywords = ["force-feedback", "simracing", "hid", "directinput", "dualsense"]
+categories = ["hardware-support", "games"]
+
+[workspace.dependencies]
+serde = { version = "1", default-features = false, features = ["std", "derive"] }
+serde_json = { version = "1", default-features = false, features = ["std"] }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

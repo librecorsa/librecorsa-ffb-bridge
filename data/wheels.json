@@ -1,0 +1,6692 @@
+{
+  "credit": "Wheel support by LibreCorsa, https://librecorsa.org",
+  "version": "1.0.0",
+  "updated": "2026-12-29",
+  "devices": [
+    {
+      "vendorId": 13422,
+      "productId": 0,
+      "name": "R16, R21, R21 Ultra or R25 Ultra",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 12,
+        "shiftUp": 13,
+        "mfdUp": 4,
+        "mfdNext": 5,
+        "mfdDown": 6,
+        "mfdPrev": 7,
+        "mfdPage": 0
+      },
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 6,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 16,
+      "name": "R16, R21, R21 Ultra or R25 Ultra",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 24,
+      "name": "R16",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 25,
+      "name": "R21, R21 Ultra or R25 Ultra",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 2,
+      "name": "R9",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 12,
+        "shiftUp": 13,
+        "mfdUp": 4,
+        "mfdNext": 5,
+        "mfdDown": 6,
+        "mfdPrev": 7,
+        "mfdPage": 0
+      },
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 6,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 18,
+      "name": "R9",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 26,
+      "name": "R9",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 4,
+      "name": "R5",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 12,
+        "shiftUp": 13,
+        "mfdUp": 4,
+        "mfdNext": 5,
+        "mfdDown": 6,
+        "mfdPrev": 7,
+        "mfdPage": 0
+      },
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 6,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 20,
+      "name": "R5",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 27,
+      "name": "R5",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 5,
+      "name": "R3",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 12,
+        "shiftUp": 13,
+        "mfdUp": 4,
+        "mfdNext": 5,
+        "mfdDown": 6,
+        "mfdPrev": 7,
+        "mfdPage": 0
+      },
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 6,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 21,
+      "name": "R3",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 23,
+      "name": "R3",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 6,
+      "name": "R12",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 12,
+        "shiftUp": 13,
+        "mfdUp": 4,
+        "mfdNext": 5,
+        "mfdDown": 6,
+        "mfdPrev": 7,
+        "mfdPage": 0
+      },
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 6,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 22,
+      "name": "R12",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 28,
+      "name": "R12",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 1,
+      "name": "CRP Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 3,
+        "brake": 4,
+        "clutch": 5,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 3,
+      "name": "SR-P Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": {
+        "throttle": 3,
+        "brake": 4,
+        "clutch": 5,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 17,
+      "name": "CRP or SR-P Pedals",
+      "kind": "pedals",
+      "mode": "compatible",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 8,
+      "name": "mBooster",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 19,
+      "name": "mBooster",
+      "kind": "pedals",
+      "mode": "compatible",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 31,
+      "name": "Handbrake",
+      "kind": "handbrake",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 30,
+      "name": "H Shifter",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 35,
+      "name": "S Shifter",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 32,
+      "name": "Universal Hub",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 33,
+      "name": "E-Stop",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 36,
+      "name": "Switches",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 37,
+      "name": "CM2 Digital Dash",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 4096,
+      "name": "AB9",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 4224,
+      "name": "AB9",
+      "kind": "flight",
+      "mode": "console",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 4098,
+      "name": "AB6",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 13422,
+      "productId": 4226,
+      "name": "AB6",
+      "kind": "flight",
+      "mode": "console",
+      "drive": null,
+      "brand": "moza",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": true,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "DirectInput direction must be the explicit +X vector (--direction 1): 0 gives no force on MOZA's driver"
+        ]
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49743,
+      "name": "G29",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechClassic",
+        "revLeds": true
+      },
+      "buttons": {
+        "boost": 0,
+        "aero": 1,
+        "mfdPage": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "restart": 8,
+        "pause": 9
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 1,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49766,
+      "name": "G923 for PlayStation (PC mode)",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechClassic",
+        "revLeds": true
+      },
+      "buttons": {
+        "boost": 0,
+        "aero": 1,
+        "mfdPage": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "restart": 8,
+        "pause": 9
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 2,
+        "brake": 5,
+        "clutch": 1,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49760,
+      "name": "G29 (PS4 mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49767,
+      "name": "G923 for PlayStation (PlayStation mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49762,
+      "name": "G920",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechHidpp"
+      },
+      "buttons": {
+        "boost": 0,
+        "mfdPage": 1,
+        "aero": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "pause": 6,
+        "restart": 7
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 1,
+        "brake": 2,
+        "clutch": 5,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49774,
+      "name": "G923 for Xbox",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechHidpp"
+      },
+      "buttons": {
+        "boost": 0,
+        "mfdPage": 1,
+        "aero": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "pause": 6,
+        "restart": 7
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 1,
+        "brake": 2,
+        "clutch": 5,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49768,
+      "name": "G PRO (PlayStation / PC)",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechKf"
+      },
+      "buttons": {
+        "boost": 0,
+        "aero": 1,
+        "mfdPage": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "restart": 8,
+        "pause": 9
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 3,
+        "brake": 4,
+        "clutch": 5,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "macOS: driven through its vendor interface (usage page 0xFFFD, report 0x01), with no TrueForce set-up"
+        ]
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49778,
+      "name": "G PRO (Xbox / PC), or an RS50 in compatibility mode",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechKf"
+      },
+      "buttons": {
+        "boost": 0,
+        "aero": 1,
+        "mfdPage": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "restart": 8,
+        "pause": 9
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 3,
+        "brake": 4,
+        "clutch": 5,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "macOS: driven through its vendor interface (usage page 0xFFFD, report 0x01), with no TrueForce set-up"
+        ]
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49782,
+      "name": "RS50",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechKf"
+      },
+      "buttons": {
+        "boost": 0,
+        "aero": 1,
+        "mfdPage": 2,
+        "camera": 3,
+        "shiftUp": 4,
+        "shiftDown": 5,
+        "restart": 8,
+        "pause": 9
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 3,
+        "brake": 4,
+        "clutch": 5,
+        "rest": -1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "macOS: driven through its vendor interface (usage page 0xFFFD, report 0x01), with no TrueForce set-up"
+        ]
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49769,
+      "name": "G PRO (PlayStation mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49780,
+      "name": "RS50 (PlayStation mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49781,
+      "name": "RS50",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "direct_drive",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49817,
+      "name": "G25",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechClassic",
+        "revLeds": false
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49819,
+      "name": "G27",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechClassic",
+        "revLeds": true
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49818,
+      "name": "Driving Force GT",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "logitechClassic",
+        "revLeds": false
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49816,
+      "name": "Driving Force Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49812,
+      "name": "Driving Force, or a wheel in compatibility mode",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49813,
+      "name": "MOMO Force",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 51715,
+      "name": "MOMO Racing",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 51716,
+      "name": "Formula Vibration Feedback",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49811,
+      "name": "WingMan Formula Force GP",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49820,
+      "name": "Speed Force Wireless",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49770,
+      "name": "G PRO Racing Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49779,
+      "name": "G Racing Adapter",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49771,
+      "name": "RS Shifter",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49784,
+      "name": "RS Shifter & Handbrake",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "logitech",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46697,
+      "name": "TX",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t248",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46711,
+      "name": "T150",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46719,
+      "name": "TMX",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46702,
+      "name": "T300RS or T-GT II",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t300rs",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46703,
+      "name": "T300RS (F1 / advanced mode)",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t300rs",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46686,
+      "name": "T500RS",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only",
+          "The T500RS is driven through DirectInput only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46724,
+      "name": "T-GT or T-GT II",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46729,
+      "name": "TS-PC Racer",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t248",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46738,
+      "name": "TS-XW",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t248",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46742,
+      "name": "T248, T128, or a base in Advanced mode",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t248",
+        "reportBytes": 63
+      },
+      "buttons": {
+        "shiftDown": 0,
+        "shiftUp": 1
+      },
+      "hatDpad": true,
+      "pedals": {
+        "throttle": 5,
+        "brake": 1,
+        "clutch": 6,
+        "rest": 1
+      },
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46701,
+      "name": "T300RS (PS4 mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "thrustmaster",
+        "backend": "t300rs",
+        "reportBytes": 31
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46749,
+      "name": "T248 (PlayStation mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46718,
+      "name": "TMX (Xbox mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [
+          1,
+          7
+        ],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46685,
+      "name": "Thrustmaster FFB Wheel",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46692,
+      "name": "TX",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [
+          1,
+          4
+        ],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46737,
+      "name": "TS-XW",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [
+          10
+        ],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46728,
+      "name": "TS-PC Racer",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46748,
+      "name": "Thrustmaster wheel (likely a T128)",
+      "kind": "base",
+      "mode": "startup",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46753,
+      "name": "T598",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46690,
+      "name": "T500RS with F1 wheel",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46696,
+      "name": "T80",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46698,
+      "name": "T80H",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46688,
+      "name": "TH8A or TH8S shifter",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46741,
+      "name": "TSS Handbrake",
+      "kind": "handbrake",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 45937,
+      "name": "T-LCM Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 45936,
+      "name": "T-LCM Pro Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46712,
+      "name": "Thrustmaster USB pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 32,
+      "name": "CSL DD, GT DD Pro or ClubSport DD",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 4,
+      "name": "ClubSport Wheel Base V2.5, or a DD base in compatibility mode",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": true,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "0004 is a ClubSport V2.5 or any DD base in compatibility mode: the product string does not tell them apart"
+        ]
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 1,
+      "name": "ClubSport Wheel Base V2",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 5,
+      "name": "CSL Elite Wheel Base+",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 3587,
+      "name": "CSL Elite Wheel Base",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 6,
+      "name": "Podium Wheel Base DD1",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 7,
+      "name": "Podium Wheel Base DD2",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 17,
+      "name": "CSR Elite",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 407,
+      "name": "Porsche 911 wheel",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {
+        "shiftUp": 4,
+        "shiftDown": 5
+      },
+      "hatDpad": true,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 910,
+      "name": "ClubSport Wheel Base V1",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "belt_gear",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 3591,
+      "name": "GT DD Pro (PlayStation mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 3588,
+      "name": "GT DD Pro (PS4 compatibility mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": "direct_drive",
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 6203,
+      "name": "ClubSport Pedals V3",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 25092,
+      "name": "CSL Elite Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 25093,
+      "name": "CSL Pedals Load Cell",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3767,
+      "productId": 25094,
+      "name": "CSL Pedals LC V2",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "fanatec",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 1314,
+      "name": "Simagic Alpha, Alpha Mini, Alpha U or M10",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note"
+        ]
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 1317,
+      "name": "Simagic P1000 Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note"
+        ]
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 1321,
+      "name": "Simagic FX Pro",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 41813,
+      "name": "VRS DirectForce Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "vrs",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": true,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Its power-saving mode turns force feedback off for a while; inputs keep working"
+        ]
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 52050,
+      "name": "VRS DirectForce Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "vrs",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": true,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Its power-saving mode turns force feedback off for a while; inputs keep working"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 1280,
+      "name": "Simagic Alpha EVO Sport",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": true,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "An Alpha EVO pulled the other way round in a player's test: use Invert and Test direction"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 1281,
+      "name": "Simagic Alpha EVO",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": true,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "An Alpha EVO pulled the other way round in a player's test: use Invert and Test direction"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 1282,
+      "name": "Simagic Alpha EVO Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": true,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "An Alpha EVO pulled the other way round in a player's test: use Invert and Test direction"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 2053,
+      "name": "Simagic GT Neo",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 2306,
+      "name": "Simagic P2000 Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 2307,
+      "name": "Simagic P500 Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note"
+        ]
+      }
+    },
+    {
+      "vendorId": 13936,
+      "productId": 2309,
+      "name": "Simagic P700 Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simagic",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3418,
+      "name": "Simucube 1",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simucube",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3425,
+      "name": "Simucube 2 Sport",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simucube",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3424,
+      "name": "Simucube 2 Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simucube",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3423,
+      "name": "Simucube 2 Ultimate",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "simucube",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3430,
+      "name": "Simucube Link Hub",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simucube",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 9267,
+      "productId": 62208,
+      "name": "Asetek Invicta",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "asetek",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": true,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Enable high-torque mode after power-up for full force"
+        ]
+      }
+    },
+    {
+      "vendorId": 9267,
+      "productId": 62209,
+      "name": "Asetek Forte",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "asetek",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": true,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Enable high-torque mode after power-up for full force"
+        ]
+      }
+    },
+    {
+      "vendorId": 9267,
+      "productId": 62211,
+      "name": "Asetek La Prima",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "asetek",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": true,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Enable high-torque mode after power-up for full force"
+        ]
+      }
+    },
+    {
+      "vendorId": 9267,
+      "productId": 62214,
+      "name": "Asetek Tony Kanaan Edition",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "asetek",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": true,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Enable high-torque mode after power-up for full force"
+        ]
+      }
+    },
+    {
+      "vendorId": 9267,
+      "productId": 61955,
+      "name": "Asetek La Prima wheel",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "asetek",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 13334,
+      "productId": 769,
+      "name": "Cammus C5",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "cammus",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13334,
+      "productId": 770,
+      "name": "Cammus C12",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "cammus",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13334,
+      "productId": 4129,
+      "name": "Cammus C5 wheel",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "cammus",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 13334,
+      "productId": 4131,
+      "name": "Cammus C12 wheel",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "cammus",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 13334,
+      "productId": 4120,
+      "name": "Cammus CP5 Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "cammus",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13588,
+      "productId": 769,
+      "name": "Conspit Ares",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "conspit",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13588,
+      "productId": 768,
+      "name": "Conspit base controller",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "conspit",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13588,
+      "productId": 5,
+      "name": "Conspit CPP.LITE Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "conspit",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 13588,
+      "productId": 7,
+      "name": "Conspit H.AO wheel",
+      "kind": "rim",
+      "mode": "pc",
+      "drive": null,
+      "brand": "conspit",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": true,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "A rim on its own USB: its buttons arrive on a separate device from steering"
+        ]
+      }
+    },
+    {
+      "vendorId": 1115,
+      "productId": 22999,
+      "name": "FFBeast Wheel",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "ffbeast",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 1115,
+      "productId": 22777,
+      "name": "FFBeast Joystick",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "ffbeast",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 1115,
+      "productId": 22888,
+      "name": "FFBeast Rudder",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "ffbeast",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 4617,
+      "productId": 65456,
+      "name": "OpenFFBoard",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "openffboard",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 8137,
+      "productId": 32844,
+      "name": "AccuForce Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": "direct_drive",
+      "brand": "accuforce",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 12869,
+      "name": "PXN V10 or V99",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 4626,
+      "name": "PXN V12",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 4370,
+      "name": "PXN V12 Lite",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 4625,
+      "name": "PXN V12 Lite 2",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 8513,
+      "name": "Lite Star GT987",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 13569,
+      "name": "Imola FFB wheel",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 61509,
+      "name": "Ardor Silverstone V2",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 14054,
+      "productId": 16399,
+      "name": "PXN VD6",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 14054,
+      "productId": 16395,
+      "name": "PXN V10 Pro",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 14054,
+      "productId": 16397,
+      "name": "PXN VD4",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "pxn",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 4341,
+      "productId": 28791,
+      "name": "Turtle Beach VelocityOne Race",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "turtlebeach",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 4341,
+      "productId": 28822,
+      "name": "Turtle Beach VelocityOne Multi-Shift",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "turtlebeach",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 4292,
+      "productId": 35586,
+      "name": "Heusinkveld Pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "heusinkveld",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5824,
+      "productId": 1463,
+      "name": "BU0836-LC load-cell interface",
+      "kind": "handbrake",
+      "mode": "pc",
+      "drive": null,
+      "brand": "leobodnar",
+      "source": "known",
+      "confidence": null,
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49761,
+      "name": "Logitech G920 (Xbox mode, before the switch)",
+      "kind": "base",
+      "mode": "startup",
+      "drive": null,
+      "brand": "logitech",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1133,
+      "productId": 49773,
+      "name": "Logitech G923 for Xbox (Xbox mode, before the switch)",
+      "kind": "base",
+      "mode": "startup",
+      "drive": null,
+      "brand": "logitech",
+      "source": "docs",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46757,
+      "name": "Thrustmaster base (start-up id)",
+      "kind": "base",
+      "mode": "startup",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Start-up id: Thrustmaster's driver (or tmdrv / hid-tminit) must switch it before it takes force"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46721,
+      "name": "Thrustmaster T-GT (unsupported mode)",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46744,
+      "name": "Thrustmaster TH8A shifter?",
+      "kind": "shifter",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "docs",
+      "confidence": "unclear",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46695,
+      "name": "Thrustmaster T80",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 1103,
+      "productId": 46743,
+      "name": "Thrustmaster T80 variant",
+      "kind": "base",
+      "mode": "pc",
+      "drive": null,
+      "brand": "thrustmaster",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "directInputOnly"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": {
+          "effectType": [
+            38,
+            48,
+            50,
+            49,
+            51,
+            52,
+            64,
+            65
+          ],
+          "effectOperation": [
+            123,
+            121,
+            122
+          ],
+          "blockLoadStatus": [
+            140,
+            141,
+            142
+          ],
+          "deviceControl": [
+            154,
+            153,
+            151,
+            152,
+            155,
+            156
+          ]
+        },
+        "modeSwitchValues": [],
+        "notes": [
+          "Thrustmaster's Windows driver declares its HID PID selectors in its own order (Stop before Start, Reset before Enable): take it from the driver, never from the PID spec. Measured on a TS-PC base only"
+        ]
+      }
+    },
+    {
+      "vendorId": 4660,
+      "productId": 48813,
+      "name": "Simagic base in compatibility mode (vJoy's default id)",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": null,
+      "brand": "simagic",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": true,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "May refuse SetProperty(AUTOCENTER) with ERROR_BUSY (0x800700AA) and still take force: logged as a note",
+          "Compatibility mode shows vJoy's default id: software that skips virtual joysticks may skip it"
+        ]
+      }
+    },
+    {
+      "vendorId": 1155,
+      "productId": 42060,
+      "name": "VRS R295 joystick",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "vrs",
+      "source": "docs",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 4607,
+      "productId": 1297,
+      "name": "PXN V900 (XInput mode)",
+      "kind": "base",
+      "mode": "console",
+      "drive": null,
+      "brand": "pxn",
+      "source": "docs",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": true,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair",
+          "Lite Star firmware: Linux plays periodic effects as sine waves"
+        ]
+      }
+    },
+    {
+      "vendorId": 121,
+      "productId": 6244,
+      "name": "PXN V900 (other mode)",
+      "kind": "base",
+      "mode": "compatible",
+      "drive": null,
+      "brand": "pxn",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "hidPid"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 4341,
+      "productId": 28804,
+      "name": "Turtle Beach VelocityOne Flight",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "turtlebeach",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 4341,
+      "productId": 28805,
+      "name": "Turtle Beach VelocityOne Flight",
+      "kind": "flight",
+      "mode": "pc",
+      "drive": null,
+      "brand": "turtlebeach",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3853,
+      "productId": 337,
+      "name": "Hori Racing Wheel Overdrive (Xbox)",
+      "kind": "base",
+      "mode": "console",
+      "drive": null,
+      "brand": "hori",
+      "source": "docs",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 3853,
+      "productId": 338,
+      "name": "Hori Racing Wheel Overdrive (Xbox)",
+      "kind": "base",
+      "mode": "console",
+      "drive": null,
+      "brand": "hori",
+      "source": "docs",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "needsModeSwitch"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 51966,
+      "productId": 41729,
+      "name": "Simnet pedals",
+      "kind": "pedals",
+      "mode": "pc",
+      "drive": null,
+      "brand": "simnet",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3332,
+      "name": "Gamepad adapter (not wheel gear)",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "other",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3333,
+      "name": "Gamepad adapter (not wheel gear)",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "other",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3334,
+      "name": "Gamepad adapter (not wheel gear)",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "other",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 3335,
+      "name": "Gamepad adapter (not wheel gear)",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "other",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 5840,
+      "productId": 2656,
+      "name": "Gamepad adapter (not wheel gear)",
+      "kind": "accessory",
+      "mode": "pc",
+      "drive": null,
+      "brand": "other",
+      "source": "docs",
+      "confidence": "single",
+      "ffb": {
+        "protocol": "none"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": true,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": [
+          "Its vendor id is shared with other makers: matched by the full vendor:product pair"
+        ]
+      }
+    },
+    {
+      "vendorId": 1356,
+      "productId": 3302,
+      "name": "DualSense Wireless Controller",
+      "kind": "gamepad",
+      "mode": "pc",
+      "drive": null,
+      "brand": "sony",
+      "source": "gamepad",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "sonyPad"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1356,
+      "productId": 3570,
+      "name": "DualSense Edge Wireless Controller",
+      "kind": "gamepad",
+      "mode": "pc",
+      "drive": null,
+      "brand": "sony",
+      "source": "gamepad",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "sonyPad"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1356,
+      "productId": 1476,
+      "name": "DualShock 4 Wireless Controller",
+      "kind": "gamepad",
+      "mode": "pc",
+      "drive": null,
+      "brand": "sony",
+      "source": "gamepad",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "sonyPad"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1356,
+      "productId": 2508,
+      "name": "DualShock 4 Wireless Controller (second generation)",
+      "kind": "gamepad",
+      "mode": "pc",
+      "drive": null,
+      "brand": "sony",
+      "source": "gamepad",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "sonyPad"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    },
+    {
+      "vendorId": 1356,
+      "productId": 2976,
+      "name": "DualShock 4 USB Wireless Adaptor",
+      "kind": "gamepad",
+      "mode": "pc",
+      "drive": null,
+      "brand": "sony",
+      "source": "gamepad",
+      "confidence": "confirmed",
+      "ffb": {
+        "protocol": "sonyPad"
+      },
+      "buttons": {},
+      "hatDpad": false,
+      "pedals": null,
+      "quirks": {
+        "needsPlusXDirection": false,
+        "autocenterBusyIsNote": false,
+        "polarityReportedInverted": false,
+        "sharedVendorId": false,
+        "ambiguousId": false,
+        "rimOnOwnUsb": false,
+        "highTorqueMode": false,
+        "powerSavingMode": false,
+        "periodicAsSine": false,
+        "pidSelectorOrder": null,
+        "modeSwitchValues": [],
+        "notes": []
+      }
+    }
+  ],
+  "logitechClassic": [
+    {
+      "productId": 49817,
+      "name": "G25"
+    },
+    {
+      "productId": 49819,
+      "name": "G27",
+      "revLeds": true
+    },
+    {
+      "productId": 49818,
+      "name": "Driving Force GT"
+    },
+    {
+      "productId": 49743,
+      "name": "G29",
+      "revLeds": true
+    },
+    {
+      "productId": 49766,
+      "name": "G923 for PlayStation (PC mode)",
+      "revLeds": true
+    }
+  ],
+  "logitechHidpp": [
+    {
+      "productId": 49762,
+      "name": "G920"
+    },
+    {
+      "productId": 49774,
+      "name": "G923 for Xbox"
+    }
+  ],
+  "logitechKf": [
+    {
+      "productId": 49782,
+      "name": "Logitech RS50"
+    },
+    {
+      "productId": 49778,
+      "name": "Logitech G PRO (or an RS50 in compatibility mode)"
+    },
+    {
+      "productId": 49768,
+      "name": "Logitech G PRO for PlayStation"
+    }
+  ],
+  "thrustmasterWheels": [
+    {
+      "productId": 46702,
+      "name": "T300RS or T-GT II",
+      "minRangeDeg": 40,
+      "maxRangeDeg": 1080,
+      "backend": "t300rs",
+      "reportBytes": 63
+    },
+    {
+      "productId": 46703,
+      "name": "T300RS (F1 mode)",
+      "minRangeDeg": 40,
+      "maxRangeDeg": 1080,
+      "backend": "t300rs",
+      "reportBytes": 63
+    },
+    {
+      "productId": 46701,
+      "name": "T300RS (PS4 mode)",
+      "minRangeDeg": 40,
+      "maxRangeDeg": 1080,
+      "backend": "t300rs",
+      "reportBytes": 31
+    },
+    {
+      "productId": 46742,
+      "name": "T248, T128, or a base in Advanced mode",
+      "minRangeDeg": 140,
+      "maxRangeDeg": 900,
+      "backend": "t248",
+      "reportBytes": 63
+    },
+    {
+      "productId": 46697,
+      "name": "TX",
+      "minRangeDeg": 140,
+      "maxRangeDeg": 900,
+      "backend": "t248",
+      "reportBytes": 63
+    },
+    {
+      "productId": 46738,
+      "name": "TS-XW",
+      "minRangeDeg": 140,
+      "maxRangeDeg": 1080,
+      "backend": "t248",
+      "reportBytes": 63
+    },
+    {
+      "productId": 46729,
+      "name": "TS-PC Racer",
+      "minRangeDeg": 140,
+      "maxRangeDeg": 1080,
+      "backend": "t248",
+      "reportBytes": 63
+    }
+  ],
+  "thrustmasterStartup": [
+    46685,
+    46692,
+    46748,
+    46737,
+    46728
+  ],
+  "thrustmasterBridgeOnly": [
+    46686
+  ],
+  "thrustmasterPid": [
+    46711,
+    46719
+  ],
+  "sharedVendorIds": [
+    1155,
+    5840,
+    1115,
+    4617,
+    8137,
+    4607,
+    4292,
+    5824,
+    51966,
+    4660
+  ],
+  "wheelMakerVendors": [
+    {
+      "vendorId": 13422,
+      "brand": "moza"
+    },
+    {
+      "vendorId": 3767,
+      "brand": "fanatec"
+    },
+    {
+      "vendorId": 13936,
+      "brand": "simagic"
+    },
+    {
+      "vendorId": 9267,
+      "brand": "asetek"
+    },
+    {
+      "vendorId": 13334,
+      "brand": "cammus"
+    },
+    {
+      "vendorId": 13588,
+      "brand": "conspit"
+    }
+  ]
+}

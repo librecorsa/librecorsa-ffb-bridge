@@ -1,0 +1,59 @@
+name: Release
+
+# A v* tag builds the bridge and puts the zips on a draft release, to be read and published by hand.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, target: x86_64-pc-windows-msvc, rustflags: "-C target-feature=+crt-static" }
+          - { os: macos-latest, target: aarch64-apple-darwin, rustflags: "" }
+          - { os: macos-latest, target: x86_64-apple-darwin, rustflags: "" }
+          # The oldest hosted Linux, so the binary also runs on older distributions
+          - { os: ubuntu-22.04, target: x86_64-unknown-linux-gnu, rustflags: "" }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - name: Build
+        env:
+          RUSTFLAGS: ${{ matrix.rustflags }}
+        run: cargo build --locked --release -p ffb-bridge --target ${{ matrix.target }}
+      - name: Zip with the licence, the notices and the udev rules
+        shell: bash
+        run: python .github/scripts/package.py ${{ matrix.target }} "$GITHUB_REF_NAME"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.target }}
+          path: dist/*.zip
+          if-no-files-found: error
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Draft the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum dist/*.zip | sed 's|dist/||' > dist/SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" dist/*.zip dist/SHA256SUMS --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes

@@ -1,0 +1,542 @@
+{
+  "$defs": {
+    "brand": {
+      "enum": [
+        "moza",
+        "logitech",
+        "thrustmaster",
+        "fanatec",
+        "simagic",
+        "simucube",
+        "vrs",
+        "asetek",
+        "cammus",
+        "conspit",
+        "pxn",
+        "ffbeast",
+        "openffboard",
+        "accuforce",
+        "turtlebeach",
+        "heusinkveld",
+        "leobodnar",
+        "hori",
+        "simnet",
+        "sony",
+        "other"
+      ]
+    },
+    "device": {
+      "additionalProperties": false,
+      "properties": {
+        "brand": {
+          "$ref": "#/$defs/brand"
+        },
+        "buttons": {
+          "additionalProperties": {
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "confidence": {
+          "enum": [
+            "confirmed",
+            "single",
+            "unclear",
+            null
+          ]
+        },
+        "drive": {
+          "enum": [
+            "direct_drive",
+            "belt_gear",
+            null
+          ]
+        },
+        "ffb": {
+          "oneOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "protocol": {
+                  "enum": [
+                    "hidPid",
+                    "logitechHidpp",
+                    "logitechKf",
+                    "directInputOnly",
+                    "needsModeSwitch",
+                    "sonyPad",
+                    "none"
+                  ]
+                }
+              },
+              "required": [
+                "protocol"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "protocol": {
+                  "const": "logitechClassic"
+                },
+                "revLeds": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "protocol",
+                "revLeds"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "backend": {
+                  "enum": [
+                    "t300rs",
+                    "t248"
+                  ]
+                },
+                "protocol": {
+                  "const": "thrustmaster"
+                },
+                "reportBytes": {
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "backend",
+                "protocol",
+                "reportBytes"
+              ],
+              "type": "object"
+            }
+          ]
+        },
+        "hatDpad": {
+          "type": "boolean"
+        },
+        "kind": {
+          "enum": [
+            "base",
+            "pedals",
+            "handbrake",
+            "shifter",
+            "rim",
+            "accessory",
+            "flight",
+            "gamepad"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "pc",
+            "compatible",
+            "console",
+            "startup"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "pedals": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "brake": {
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "clutch": {
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "rest": {
+                  "enum": [
+                    -1,
+                    1
+                  ]
+                },
+                "throttle": {
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "brake",
+                "clutch",
+                "rest",
+                "throttle"
+              ],
+              "type": "object"
+            }
+          ]
+        },
+        "productId": {
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "quirks": {
+          "additionalProperties": false,
+          "properties": {
+            "ambiguousId": {
+              "type": "boolean"
+            },
+            "autocenterBusyIsNote": {
+              "type": "boolean"
+            },
+            "highTorqueMode": {
+              "type": "boolean"
+            },
+            "modeSwitchValues": {
+              "items": {
+                "maximum": 65535,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "type": "array"
+            },
+            "needsPlusXDirection": {
+              "type": "boolean"
+            },
+            "notes": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "periodicAsSine": {
+              "type": "boolean"
+            },
+            "pidSelectorOrder": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "blockLoadStatus": {
+                      "items": {
+                        "maximum": 65535,
+                        "minimum": 0,
+                        "type": "integer"
+                      },
+                      "type": "array"
+                    },
+                    "deviceControl": {
+                      "items": {
+                        "maximum": 65535,
+                        "minimum": 0,
+                        "type": "integer"
+                      },
+                      "type": "array"
+                    },
+                    "effectOperation": {
+                      "items": {
+                        "maximum": 65535,
+                        "minimum": 0,
+                        "type": "integer"
+                      },
+                      "type": "array"
+                    },
+                    "effectType": {
+                      "items": {
+                        "maximum": 65535,
+                        "minimum": 0,
+                        "type": "integer"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "required": [
+                    "blockLoadStatus",
+                    "deviceControl",
+                    "effectOperation",
+                    "effectType"
+                  ],
+                  "type": "object"
+                }
+              ]
+            },
+            "polarityReportedInverted": {
+              "type": "boolean"
+            },
+            "powerSavingMode": {
+              "type": "boolean"
+            },
+            "rimOnOwnUsb": {
+              "type": "boolean"
+            },
+            "sharedVendorId": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "ambiguousId",
+            "autocenterBusyIsNote",
+            "highTorqueMode",
+            "modeSwitchValues",
+            "needsPlusXDirection",
+            "notes",
+            "periodicAsSine",
+            "pidSelectorOrder",
+            "polarityReportedInverted",
+            "powerSavingMode",
+            "rimOnOwnUsb",
+            "sharedVendorId"
+          ],
+          "type": "object"
+        },
+        "source": {
+          "enum": [
+            "known",
+            "docs",
+            "gamepad"
+          ]
+        },
+        "vendorId": {
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "brand",
+        "buttons",
+        "confidence",
+        "drive",
+        "ffb",
+        "hatDpad",
+        "kind",
+        "mode",
+        "name",
+        "pedals",
+        "productId",
+        "quirks",
+        "source",
+        "vendorId"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "credit": {
+      "type": "string"
+    },
+    "devices": {
+      "items": {
+        "$ref": "#/$defs/device"
+      },
+      "type": "array"
+    },
+    "logitechClassic": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "productId": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "revLeds": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name",
+          "productId"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "logitechHidpp": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "productId": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "productId"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "logitechKf": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "productId": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "productId"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "sharedVendorIds": {
+      "items": {
+        "maximum": 65535,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "type": "array"
+    },
+    "thrustmasterBridgeOnly": {
+      "items": {
+        "maximum": 65535,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "type": "array"
+    },
+    "thrustmasterPid": {
+      "items": {
+        "maximum": 65535,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "type": "array"
+    },
+    "thrustmasterStartup": {
+      "items": {
+        "maximum": 65535,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "type": "array"
+    },
+    "thrustmasterWheels": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "backend": {
+            "enum": [
+              "t300rs",
+              "t248"
+            ]
+          },
+          "maxRangeDeg": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "minRangeDeg": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "productId": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "reportBytes": {
+            "maximum": 255,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "backend",
+          "maxRangeDeg",
+          "minRangeDeg",
+          "name",
+          "productId",
+          "reportBytes"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "updated": {
+      "format": "date",
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "wheelMakerVendors": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "brand": {
+            "$ref": "#/$defs/brand"
+          },
+          "vendorId": {
+            "maximum": 65535,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "brand",
+          "vendorId"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "credit",
+    "devices",
+    "logitechClassic",
+    "logitechHidpp",
+    "logitechKf",
+    "sharedVendorIds",
+    "thrustmasterBridgeOnly",
+    "thrustmasterPid",
+    "thrustmasterStartup",
+    "thrustmasterWheels",
+    "updated",
+    "version",
+    "wheelMakerVendors"
+  ],
+  "title": "LibreCorsa racing wheel database (data/wheels.json)",
+  "type": "object"
+}
