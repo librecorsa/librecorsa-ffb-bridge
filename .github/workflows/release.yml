@@ -31,7 +31,7 @@ jobs:
       - name: Build
         env:
           RUSTFLAGS: ${{ matrix.rustflags }}
-        run: cargo build --locked --release -p ffb-bridge --target ${{ matrix.target }}
+        run: cargo build --locked --release -p librecorsa-ffb-bridge --target ${{ matrix.target }}
       - name: Zip with the licence, the notices and the udev rules
         shell: bash
         run: python .github/scripts/package.py ${{ matrix.target }} "$GITHUB_REF_NAME"

@@ -46,6 +46,11 @@ pub const CREDIT: &str = "Wheel support by LibreCorsa, https://librecorsa.org";
 /// Crate name, for smoke tests and diagnostics.
 pub const CRATE_NAME: &str = env!("CARGO_PKG_NAME");
 
+/// Builds the example in the README.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+pub struct Readme;
+
 #[cfg(test)]
 mod tests {
     #[test]

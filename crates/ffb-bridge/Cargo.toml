@@ -1,14 +1,20 @@
 [package]
-name = "ffb-bridge"
+name = "librecorsa-ffb-bridge"
 description = "Standalone cross-platform force-feedback WebSocket bridge and UDP telemetry relay for web racing sims"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license-file.workspace = true
 repository.workspace = true
+homepage.workspace = true
+readme = "README.md"
+exclude = ["/tests"]
 authors.workspace = true
 keywords.workspace = true
 categories.workspace = true
+
+[lib]
+name = "ffb_bridge"
 
 [[bin]]
 name = "librecorsa-ffb-bridge"
@@ -20,7 +26,7 @@ default = []
 audio = ["ffb-core/audio"]
 
 [dependencies]
-ffb-core = { path = "../ffb-core", default-features = false }
+ffb-core = { path = "../ffb-core", version = "0.1.0", default-features = false }
 axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "ws"] }
 futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
 serde.workspace = true

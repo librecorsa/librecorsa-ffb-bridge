@@ -24,7 +24,7 @@ def linked_crates(target):
     meta = json.loads(out)
     packages = {p["id"]: p for p in meta["packages"]}
     nodes = {n["id"]: n for n in meta["resolve"]["nodes"]}
-    todo = [p["id"] for p in meta["packages"] if p["name"] == "ffb-bridge"]
+    todo = [p["id"] for p in meta["packages"] if p["name"] == NAME]
     seen = set()
     while todo:
         package = todo.pop()

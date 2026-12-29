@@ -11,6 +11,7 @@ edition = "2024"
 rust-version = "1.88"
 license-file = "LICENSE"
 repository = "https://github.com/librecorsa/librecorsa-ffb-bridge"
+homepage = "https://librecorsa.org"
 authors = ["Alp Yalay", "LibreCorsa contributors"]
 keywords = ["force-feedback", "simracing", "hid", "directinput", "dualsense"]
 categories = ["hardware-support", "games"]

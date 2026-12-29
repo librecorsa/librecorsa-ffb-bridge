@@ -38,7 +38,7 @@ There are three things in here:
 | | |
 | :-- | :-- |
 | **The bridge** | A small program that runs next to your game. A web page or any other program sends it a number over a WebSocket, and it turns the wheel, 500 times a second. |
-| **`ffb-core`** | The Rust library under it, for a native game that wants to drive the wheel itself. It also does DualSense triggers and haptics. |
+| **`ffb-core`** | The Rust library under it, for a native game that wants to drive the wheel itself. It also does DualSense triggers and haptics. Add it with `cargo add ffb-core`; [its page](https://crates.io/crates/ffb-core) has an example. |
 | **The wheel database** | USB ids, button and pedal layouts, force feedback protocols and quirks of 177 devices from 21 makers: 114 wheel bases, and pedals, shifters, handbrakes and rims. As [JSON](data/wheels.json) and [CSV](data/wheels.csv), for any language. |
 
 If your game runs in Chrome or Edge, you may not need a program at all: [webhid-wheels](https://github.com/librecorsa/webhid-wheels) drives many wheels straight from the page.
@@ -53,12 +53,11 @@ If your game runs in Chrome or Edge, you may not need a program at all: [webhid-
 
 The programs aren't signed, so your system asks before it runs one. On Windows, choose *More info*, then *Run anyway*. On a Mac, run `xattr -d com.apple.quarantine librecorsa-ffb-bridge` once. On Linux, your user needs [access to the wheel](docs/SETUP.md#linux-evdev--udev) first.
 
-To build it yourself, you need [Rust](https://rustup.rs) 1.88 or newer:
+If you have [Rust](https://rustup.rs) 1.88 or newer, you can also get it from [crates.io](https://crates.io/crates/librecorsa-ffb-bridge):
 
 ```bash
-git clone https://github.com/librecorsa/librecorsa-ffb-bridge
-cd librecorsa-ffb-bridge
-cargo run --release -- --max 0.3
+cargo install librecorsa-ffb-bridge
+librecorsa-ffb-bridge --max 0.3
 ```
 
 `--max 0.3` keeps the wheel at 30 % of its strength. Leave it there until you know which way it pulls.

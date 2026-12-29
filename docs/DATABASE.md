@@ -155,9 +155,9 @@ match devices::identify(0x046d, 0xc24f, "G29 Driving Force Racing Wheel") {
 6. Write the files again and run the tests:
 
 ```sh
-cargo run -p ffb-bridge -- --dump-devices > data/wheels.json
-cargo run -p ffb-bridge -- --dump-schema > data/wheels.schema.json
-cargo run -p ffb-bridge -- --dump-csv > data/wheels.csv
+cargo run -p librecorsa-ffb-bridge -- --dump-devices > data/wheels.json
+cargo run -p librecorsa-ffb-bridge -- --dump-schema > data/wheels.schema.json
+cargo run -p librecorsa-ffb-bridge -- --dump-csv > data/wheels.csv
 cargo test --workspace
 ```
 

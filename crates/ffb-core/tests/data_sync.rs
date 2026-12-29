@@ -20,7 +20,7 @@ fn assert_generated(name: &str, expected: &str, flag: &str) -> String {
     let on_disk = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("failed to read {}: {e}", path.display()));
     assert!(
         on_disk == expected,
-        "data/{name} is out of sync with ffb_core::devices; regenerate with `cargo run -p ffb-bridge -- {flag} > data/{name}`"
+        "data/{name} is out of sync with ffb_core::devices; regenerate with `cargo run -p librecorsa-ffb-bridge -- {flag} > data/{name}`"
     );
     on_disk
 }
