@@ -78,7 +78,7 @@ function setForce(force) {
 const testDirection = () => bridge.send(JSON.stringify({ t: "test" }));
 ```
 
-Pages on `localhost` can connect straight away. A page on your own site needs its address on the list: `--origin https://your-game.example`.
+Pages on `localhost` can connect straight away. A page on your own site needs its address on the list: `--origin https://your-game.example`. A program that isn't a web page has to send the header `Origin: http://localhost` when it connects.
 
 The bridge can also shake the wheel over kerbs, pulse it with the ABS, set the rotation of older Logitech wheels and pass telemetry on to a dashboard. All of that is in [the protocol](docs/PROTOCOL.md).
 
