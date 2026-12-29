@@ -3,7 +3,9 @@
 <a href="https://librecorsa.org"><img src="media/banner.jpg" alt="Force feedback bridge by LibreCorsa" width="100%" /></a>
 
 <p>
-  <a href="#quick-start"><b>Quick start</b></a>
+  <a href="../../releases/latest"><b>Download</b></a>
+  &nbsp;·&nbsp;
+  <a href="#quick-start">Quick start</a>
   &nbsp;·&nbsp;
   <a href="docs/PROTOCOL.md">Protocol</a>
   &nbsp;·&nbsp;
@@ -43,7 +45,15 @@ If your game runs in Chrome or Edge, you may not need a program at all: [webhid-
 
 ## Quick start
 
-You need [Rust](https://rustup.rs) 1.88 or newer.
+[Download the zip](../../releases/latest) for your system, unpack it, open a terminal in its folder and run:
+
+```bash
+./librecorsa-ffb-bridge --max 0.3
+```
+
+The programs aren't signed, so your system asks before it runs one. On Windows, choose *More info*, then *Run anyway*. On a Mac, run `xattr -d com.apple.quarantine librecorsa-ffb-bridge` once. On Linux, your user needs [access to the wheel](docs/SETUP.md#linux-evdev--udev) first.
+
+To build it yourself, you need [Rust](https://rustup.rs) 1.88 or newer:
 
 ```bash
 git clone https://github.com/librecorsa/librecorsa-ffb-bridge
