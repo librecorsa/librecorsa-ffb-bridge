@@ -140,4 +140,6 @@ This is free, and so is the game it comes from. If it saved you some work, you c
 - [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): whose work this builds on
 - [LibreCorsa](https://librecorsa.org), [its code](https://github.com/librecorsa/librecorsa), [Discord](https://discord.gg/hCZCvsksgH) and [r/librecorsa](https://www.reddit.com/r/librecorsa/)
 
+From [LibreCorsa](https://librecorsa.org), created by [Velosoft Studios](https://velosoft.dev).
+
 Wheel and brand names belong to their makers, who have no part in this project.
